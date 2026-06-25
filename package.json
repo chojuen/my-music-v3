@@ -1,0 +1,28 @@
+{
+  "name": "music-player-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "~1.23.1",
+    "@react-native-community/slider": "4.5.2",
+    "buffer": "^6.0.3",
+    "expo": "~53.0.0",
+    "expo-av": "~14.0.5",
+    "expo-document-picker": "~12.0.2",
+    "expo-file-system": "~17.0.1",
+    "expo-image-picker": "~15.0.5",
+    "expo-media-library": "~16.0.4",
+    "music-metadata-browser": "^2.5.10",
+    "react": "18.2.0",
+    "react-native": "0.74.1",
+    "react-native-draggable-flatlist": "^4.0.1",
+    "react-native-gesture-handler": "~2.16.1",
+    "react-native-reanimated": "~3.10.1"
+  },
+  "private": true
+}
